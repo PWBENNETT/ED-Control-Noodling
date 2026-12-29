@@ -145,4 +145,5 @@
 	</DualShock4>
 	<VPCPanel>							<PID>0259</PID>		<VID>3344</VID>		</VPCPanel>
 	<VPCThrottle>						<PID>0197</PID>		<VID>3344</VID>		</VPCThrottle>
+	<MozaAFB9>							<PID>1000</PID>		<VID>346E</VID>		</MozaAFB9>
 </Root>
