@@ -11,40 +11,41 @@
     <!-- Radar Depression (Top Lever) -->
 	<Joy_RZAxis>Moza Depr</Joy_RZAxis>
 	<Joy_1>Moza Depr Lock</Joy_1>
-	<Joy_2>Moza Depr Unlock</Joy_2>
-	<Joy_41>Moza Depr Low</Joy_41>
+	<Joy_2>Moza Depr Min</Joy_2>
+	<Joy_41>Moza Depr Mid</Joy_41>
 	<Joy_22>Moza Depr High</Joy_22>
 	<Joy_3>Moza Depr Max</Joy_3>
 
     <!-- Trigger -->
-	<Joy_4>Moza [x52b1]</Joy_4><!-- First Stage-->
-    <Joy_5>Moza [x52b1] Full</Joy_5><!-- Second Stage -->
+	<Joy_4>Moza [x52prob1]</Joy_4><!-- First Stage-->
+    <Joy_5>Moza [x52prob15]</Joy_5><!-- Second Stage -->
 
     <!-- Nosewheel Steering (Pinkie) -->
     <Joy_6>Moza NWS</Joy_6>
 
     <!-- Unknown Name (Bottom Lever) -->
-	<Joy_7>Moza [x52b6] Unclosed</Joy_7>
-	<Joy_8>Moza [x52b6] Closed</Joy_8>
-	<Joy_VAxis>Moza [x52b6]</Joy_VAxis>
+	<Joy_7>Moza [x52prob6] Unclosed</Joy_7>
+	<Joy_8>Moza [x52prob6] Closed</Joy_8>
+	<Joy_VAxis>Moza [x52prob6]</Joy_VAxis>
 
     <!-- Rear and Side Controls -->
     
     <!-- Unknown Name (Top Left) -->
     <Joy_21>Moza TL</Joy_21>
-    <Joy_22>Moza TL U</Joy_22>
-    <Joy_23>Moza TL R</Joy_23>
-    <Joy_24>Moza TL D</Joy_24>
-    <Joy_25>Moza TL L</Joy_25>
+    <Joy_22>Moza TL [x52b16]</Joy_22>
+    <Joy_23>Moza TL [x52b17]</Joy_23>
+    <Joy_24>Moza TL [x52b18]</Joy_24>
+    <Joy_25>Moza TL [x52b19]</Joy_25>
 
     <!-- Weapons Release (Top Center) -->
-    <Joy_20>Moza Weap Rel [x52b2]</Joy_20>
+    <Joy_20>Moza [x52prob2]</Joy_20>
 
     <!-- Trim (Top Right) -->
-    <Joy_POV1Up>Moza [x52prop1u]</Joy_POV1Up>
-    <Joy_POV1Right>Moza [x52prop1r]</Joy_POV1Right>
-    <Joy_POV1Down>Moza [x52prop1d]</Joy_POV1Down>
-    <Joy_POV1Left>Moza [x52prop1l]</Joy_POV1Left>
+    <Joy_19>Moza Trim</Joy_19>
+    <Joy_POV1Up>Moza Trim [x52prop1u]</Joy_POV1Up>
+    <Joy_POV1Right>Moza Trim [x52prop1r]</Joy_POV1Right>
+    <Joy_POV1Down>Moza Trim [x52prop1d]</Joy_POV1Down>
+    <Joy_POV1Left>Moza Trim [x52prop1l]</Joy_POV1Left>
 
 	<!-- Radar (Analog Bottom Left) -->
     <Joy_26>Moza RDR [x360LThumb]</Joy_26>
@@ -53,30 +54,35 @@
 
     <!-- Target Management System (Bottom Center) -->
     <Joy_31>Moza TMS</Joy_31>
-    <Joy_32>Moza TMS [x52prob24] U</Joy_32>
-    <Joy_33>Moza TMS [x52prob25] R</Joy_33>
-    <Joy_34>Moza TMS [x52prob26] D</Joy_34>
-    <Joy_35>Moza TMS [x52prob27] L</Joy_35>
+    <Joy_32>Moza TMS [x52prob24]</Joy_32>
+    <Joy_33>Moza TMS [x52prob25]</Joy_33>
+    <Joy_34>Moza TMS [x52prob26]</Joy_34>
+    <Joy_35>Moza TMS [x52prob27]</Joy_35>
 
     <!-- Data Management System (Bottom Right) -->
     <Joy_36>Moza DMS</Joy_36>
-    <Joy_37>Moza DMS [x52prob20] U</Joy_37>
-    <Joy_38>Moza DMS [x52prob21] R</Joy_38>
-    <Joy_39>Moza DMS [x52prob22] D</Joy_39>
-    <Joy_40>Moza DMS [x52prob23] L</Joy_40>
+    <Joy_37>Moza DMS [x52prob20]</Joy_37>
+    <Joy_38>Moza DMS [x52prob21]</Joy_38>
+    <Joy_39>Moza DMS [x52prob22]</Joy_39>
+    <Joy_40>Moza DMS [x52prob23]</Joy_40>
 
     <!-- Countermeasure Management System (Thumb Side) -->
-    <Joy_9>Moza CMS [x360Start]</Joy_9>
-    <Joy_10>Moza CMS [x360PadU]</Joy_10>
-    <Joy_11>Moza CMS [x360PadR]</Joy_11>
-    <Joy_12>Moza CMS [x360PadD]</Joy_12>
-    <Joy_13>Moza CMS [x360PadL]</Joy_13>
+    <!-- Note: I rotated the labels for this hat by 90 degrees --> 
+    <!-- My markings make U R D L map to Away from Player, Away from Base, Towards Player, Towards Base -->
+    <!-- The default has  U R D L map to Away from Base, Towards Player, Towards Base, Away from Player -->
+    <!-- Same icons as MMC but that's kinda okay -->
+    <Joy_9>Moza CMS</Joy_9>
+    <Joy_13>Moza CMS [x52b20]</Joy_13>
+    <Joy_10>Moza CMS [x52b21]</Joy_10>
+    <Joy_11>Moza CMS [x52b22]</Joy_11>
+    <Joy_12>Moza CMS [x52b23]</Joy_12>
 
     <!-- Master Mode Control (Index Side) -->
-    <Joy_14>Moza MMC [x52b4]</Joy_14>
-    <Joy_15>Moza MMC [x52b4] U</Joy_15>
-    <Joy_16>Moza MMC [x52b4] R</Joy_16>
-    <Joy_17>Moza MMC [x52b4] D</Joy_17>
-    <Joy_18>Moza MMC [x52b4] L</Joy_18>
+    <!-- Same icons as CMS but that's kinda okay -->
+    <Joy_14>Moza MMC</Joy_14>
+    <Joy_15>Moza MMC [x52b20]</Joy_15>
+    <Joy_16>Moza MMC [x52b21]</Joy_16>
+    <Joy_17>Moza MMC [x52b22]</Joy_17>
+    <Joy_18>Moza MMC [x52b23]</Joy_18>
 
 </Root>
