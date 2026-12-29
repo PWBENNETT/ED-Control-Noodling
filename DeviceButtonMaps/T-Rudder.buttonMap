@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Root>
+
+    <Joy_XAxis>T-Rudder Pedal Left</Joy_XAxis>
+	<Joy_YAxis>T-Rudder Pedal Right</Joy_YAxis>
+	<Joy_ZAxis>T-Rudder</Joy_ZAxis>
+
+</Root>

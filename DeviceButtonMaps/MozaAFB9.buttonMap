@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Root>
+
+	<Joy_1>Moza Lever Lock</Joy_1>
+	<Joy_2>Moza Lever Unlock</Joy_2>
+	<Joy_41>Moza Lever Low</Joy_41>
+	<Joy_22>Moza Lever High</Joy_22>
+	<Joy_3>Moza Lever Max</Joy_3>
+	<Joy_RZAxis>Moza Lever</Joy_RZAxis>
+
+	<Joy_7>[x52b6] Open</Joy_7>
+	<Joy_8>[x52b6] Closed</Joy_8>
+	<Joy_VAxis>Moza [x52b6]</Joy_VAxis>
+
+	<Joy_4>Moza [x52b1]</Joy_4><!-- Gun Trigger -->
+    <Joy_5>Moza [x52b1] Full</Joy_5><!-- Gun Trigger Second Stage --><!-- TODO: Find the right icon -->
+
+    <Joy_20>Moza Pinkie</Joy_20><!-- Weapons Release -->
+
+    <!-- <Joy_5>Moza [x52b4]</Joy_5> Master Mode Control -->
+
+    <Joy_POV1Up>Moza [x52prop1u]</Joy_POV1Up><!-- Trim Hat --><!-- isn't this an 8-way? -->
+    <Joy_POV1Right>Moza [x52prop1r]</Joy_POV1Right>
+    <Joy_POV1Down>Moza [x52prop1d]</Joy_POV1Down>
+    <Joy_POV1Left>Moza [x52prop1l]</Joy_POV1Left>
+
+    <Joy_32>Moza TMS [x52prob24]</Joy_32><!-- Target Management System -->
+    <Joy_33>Moza TMS [x52prob25]</Joy_33>
+    <Joy_34>Moza TMS [x52prob26]</Joy_34>
+    <Joy_35>Moza TMS [x52prob27]</Joy_35>
+    <Joy_31>Moza TMS</Joy_31>
+
+    <Joy_37>Moza DMS [x52prob20]</Joy_37><!-- Data Management System -->
+    <Joy_38>Moza DMS [x52prob21]</Joy_38>
+    <Joy_39>Moza DMS [x52prob22]</Joy_39>
+    <Joy_40>Moza DMS [x52prob23]</Joy_40>
+    <Joy_36>Moza DMS</Joy_36>
+
+    <Joy_15>Moza WR [ps4RThumbU]</Joy_15><!-- Weapons Release -->
+    <Joy_16>Moza WR [ps4RThumbR]</Joy_16>
+    <Joy_18>Moza WR [ps4RThumbD]</Joy_18>
+    <Joy_17>Moza WR [ps4RThumbL]</Joy_17>
+    <Joy_14>Moza WR [ps4RThumb]</Joy_14>
+
+    <Joy_13>Moza CMS [ps4LThumbU]</Joy_13><!-- Countermeasure Management System -->
+    <Joy_10>Moza CMS [ps4LThumbR]</Joy_10>
+    <Joy_11>Moza CMS [ps4LThumbD]</Joy_11>
+    <Joy_12>Moza CMS [ps4LThumbL]</Joy_12>
+    <Joy_9>Moza CMS [ps4LThumb]</Joy_9>
+
+    <Joy_6>Moza [x52b2]</Joy_6><!-- Nosewheel Steering -->
+
+<!-- [x360LThumb] -->
+
+    <Joy_XAxis>Moza [x52prox]</Joy_XAxis>
+	<Joy_YAxis>Moza [x52proy]</Joy_YAxis>
+
+    <Joy_RXAxis>Moza [x360LXAxis]</Joy_RXAxis>
+	<Joy_RYAxis>Moza [x360LYAxis]</Joy_RYAxis>
+	<Joy_26>Moza [x360LThumb]</Joy_26>
+
+	<Joy_ZAxis>Moza Z</Joy_ZAxis>
+	<Joy_UAxis>Moza U</Joy_UAxis>
+
+</Root>
